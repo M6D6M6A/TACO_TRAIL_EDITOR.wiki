@@ -1,3 +1,4 @@
+## All Functions
 ```
 # Create a new track object
 t = track()
